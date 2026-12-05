@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KnightMoves  Play Chess Online</title>
+<link rel="icon" href="images/image copy.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <button id="menuBtn" class="menu-btn"> Menu</button>
+  <nav id="sidebar" class="sidebar">
+    <a href="#home" class="logo"><img src="images/image copy.png" alt="logo" width="36"> KnightMoves</a>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#play">Play</a></li>
+      <li><a href="#features">Puzzles</a></li>
+      <li><a href="#features">Lessons</a></li>
+      <li><a href="#features">Tournaments</a></li>
+    </ul>
+  </nav>
+  <div class="top-header">
+    <div class="top-title">
+      <h1 class="app-name"> KnightMoves</h1>
+      <p class="app-tagline">Play. Learn. Improve.</p>
+    </div>
+    <input class="search" type="text" id="search" placeholder="Search players, lessons...">
+    <div class="top-buttons">
+      <button class="btn grey" id="themeBtn"> Dark</button>
+      <button class="btn grey" data-msg="login">Log In</button>
+      <button class="btn green" data-msg="signup">Sign Up</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div>
+      <h2>Play Chess Online</h2>
+      <p>Play, solve puzzles, learn and join tournaments. Free for everyone.</p>
+      <button class="btn green big" data-msg="play">Play Now</button>
+    </div>
+    <img src="images/image.png" alt="Chess board with pieces">
+  </section>
+
+  <section id="play" class="preview">
+    <div id="board" class="board"></div>
+    <div>
+      <h2>Try a move</h2>
+      <p>Click a piece, then click a square.</p>
+      <p id="status" class="status">White to move</p>
+      <p id="moves">Moves: 0</p>
+      <button id="undo" class="btn grey">Undo</button>
+      <button id="reset" class="btn green">Reset</button>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <h2>Features</h2>
+    <div class="cards">
+      <div class="card"><h3> Play Online</h3><p>Play against players worldwide.</p><p class="more" hidden>Choose a time control: bullet, blitz or rapid.</p><small>Click to see more</small></div>
+      <div class="card"><h3> Puzzles</h3><p>Improve your tactics daily.</p><p class="more" hidden>A new puzzle is added every day.</p><small>Click to see more</small></div>
+      <div class="card"><h3> Lessons</h3><p>Learn from expert coaches.</p><p class="more" hidden>Lessons cover openings, tactics and endgames.</p><small>Click to see more</small></div>
+      <div class="card"><h3> Tournaments</h3><p>Compete and win rating points.</p><p class="more" hidden>Join a free Arena tournament every hour.</p><small>Click to see more</small></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to play?</h2>
+    <p>Create a free account today.</p>
+    <button class="btn green big" data-msg="signup">Create Account</button>
+  </section>
+</main>
+
+<footer>
+  <div class="links"><a href="#home">Home</a><a href="#play">Play</a><a href="#features">Features</a><a href="#">Help</a></div>
+  <div class="links"><a href="https://twitter.com">Twitter</a><a href="https://youtube.com">YouTube</a><a href="https://facebook.com">Facebook</a></div>
+  <p>© 2026 KnightMoves. Student project inspired by Chess.com.</p>
+</footer>
+
+<div id="modal" class="modal" hidden>
+  <form id="form" class="modal-box">
+    <h2 id="modalTitle">Sign Up</h2>
+    <input id="email" type="text" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+    <p id="error" class="error"></p>
+    <button class="btn green" type="submit">Submit</button>
+    <button class="btn grey" type="button" id="close">Cancel</button>
+  </form>
+</div>
+<button id="topBtn" class="top-btn" hidden></button>
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
